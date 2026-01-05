@@ -1,10 +1,10 @@
 {
   lib,
   fetchPypi,
-  python3,
+  python312,
 }:
 
-python3.pkgs.buildPythonApplication rec {
+python312.pkgs.buildPythonApplication rec {
   pname = "mitm6";
   version = "0.3.0";
   pyproject = true;
@@ -14,9 +14,9 @@ python3.pkgs.buildPythonApplication rec {
     hash = "sha256-g+eFcJdgP7CQ6ntN17guJa4LdkGIb91mr/NKRPIukP8=";
   };
 
-  build-system = with python3.pkgs; [ setuptools ];
+  build-system = with python312.pkgs; [ setuptools ];
 
-  dependencies = with python3.pkgs; [
+  dependencies = with python312.pkgs; [
     future
     netifaces
     scapy
